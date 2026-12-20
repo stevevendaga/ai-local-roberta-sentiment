@@ -1,4 +1,4 @@
-# Local sentiment inference
+# Local AI sentiment analysis with RoBERTa
 
 A device-aware Python notebook runs a RoBERTa sentiment model outside Colab.
 
